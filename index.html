@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta http-equiv="X-UA-Compatible" content="ie=edge">
+  <title>Landing Page empresarial</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="hed">
+  <div class="div1">
+  <nav class="logo">
+  <div id="nome">Sol<span>Ventus</span><i id="sol1" class="bi bi-brightness-high"></i>
+  </div>
+  <button id='bt' aria-label="Abrir menu">
+  <i class="bi bi-list"></i>
+</button>
+  <ul id="links">
+    <li>
+    <a href="home">Home</a>
+    </li>
+    <li>
+    <a href="sobre">Sobre Nós</a>
+    </li>
+    <li>
+    <a href="novidade">Novidades</a>
+    </li>
+    <li>
+    <a href="como-funciona">Como Funciona</a>
+    </li>
+    <li>
+    <a href="#form1">Análise Grátis</a>
+    </li>
+    <li>
+    <a href="cont" class="cont">Contatar</a>
+    </li>
+  </ul>
+  </nav>
+  </div>
+  </header>
+  
+  <section class="sec1">
+    <div class="grid">
+    </div>
+    <div class="div1">
+    <div class="conteudo">
+    <h1 id="sh1">Reduza <span class="dest">70%</span> da sua conta de luz. Energia eólica e solar com tecnologia de ponta no Ceará.
+    </h1>
+    <p>Chegando agora nas cidades de Tauá, Arneiroz, Crateús e Juazeiro do Norte.
+    </p>
+    <a href="#formsec" class="btn">Solicitar análise de viabilidade
+    </a>
+    </div>
+    </div>
+  </section>
+  
+  <section class="sec2" id="tech">
+  <div class="div1">
+  <h2 class="titu">Tecnologia com resultado
+  </h2>
+  </div>
+  <div class="n1">
+  <div class="item">
+  <h3 data-numero="437">0
+  </h3>
+  <p>MW instalados
+ </p>
+  </div>
+  <div class="item">
+  <h3 data-numero="14">0
+  </h3>
+  <p>Países Atendidos
+  </p>
+  </div>
+  <div class="item">
+  <h3 data-numero="99">0
+  </h3>
+  <p>% de satisfação dos clientes
+  </p>
+  </div>
+  <div class="item">
+  <h3 data-numero="20">0
+  </h3>
+  <p>Monitoramento 20 horas por dia
+  </p>
+  </div>
+  </div>
+  </section>
+  
+  <section class="sec2" id="funcionamento">
+    <div class="div1">
+    <h2 class="titu">
+    <span>Funcionamento</span>
+    </h2>
+    <div class="pas">
+    <div class="pas-c">
+    <div class="pas-n">1
+    </div>
+    <h3 class="h3s">Análise
+    </h3>
+    <p>Temos uma equipe que analisa o consumo, local e estrutura para criar um projeto ideal.
+    </p>
+    </div>
+    <div class="pas-c">
+    <div class="pas-n">2</div>
+    <h3 class="h3s">Instalação Rápida</h3>
+    <p>Nossos engenheiros instalam o projeto com equipamentos de ponta e total segurança.
+    </p>
+    </div>
+    <div class="pas-c">
+    <div class="pas-n">3
+    </div>
+    <h3 class="h3s">Economia
+    </h3>
+    <p>Você economiza na primeira fatura e acompanha tudo pelo aplicativo.
+    </p>
+    </div>
+    </div>
+    </div>
+  </section>
+  
+  <section class="sec2 formsec" id="formsec">
+    <div class="div1">
+    <div class="fdiv">
+    <h2 class="titu" id="fh2">Descubra a <span class="dest">viabilidade</span> em até 24H
+    </h2>
+    <p class="ps1">Preencha os dados abaixo.
+    </p>
+    <form action="" class="form1" id="form1">
+    <div class="fgrid">
+    <div class="fgrupo">
+    <label for="nome2">Nome</label>
+    <input type="text" id="nome2" name="nome2" required>
+    </div>
+      
+    <div class="fgrupo">
+    <label for="email">E-mail</label>
+    <input type="email" name="email" id="email" required>
+    </div>
+      
+    <div class="fgrupo">
+    <label for="consumo">Consumo médio KWH/mês
+    </label>
+    <input type="number" placeholder="Ex:6000" id="consumo" name="consumo" required>
+    </div>
+      
+    <div class="fgrupo">
+    <label for="cidade">Qual a cidade do Ceará
+    </label>
+    <select name="cidade" id="cidade" required>
+      <option value="">Selecione
+      </option>
+      <option value="Tauá">Tauá
+      </option>
+      <option value="Arneiroz">Arneiroz
+      </option>
+      <option value="Sobral">Sobral
+      </option>
+      <option value="Crateús">Crateús
+      </option>
+      <option value="Juazeiro do Norte">Juazeiro do Norte
+      </option>
+      <option value="Fortaleza">Fortaleza
+      </option>
+    </select>
+    </div>
+      
+    <div class="fgrupo">
+    <label for="telhado">Tipo de telhado/solo
+    </label>
+    <select name="telhado" id="telhado" required>
+      <option value="">Selecione
+      </option>
+      <option value="Metálico">Metálico
+      </option>
+      <option value="Fibrocimento">Fibrocimento
+      </option>
+      <option value="Laje">Laje
+      </option>
+      <option value="Solo">Solo
+      </option>
+    </select>
+    </div>
+      
+    <div class="fgrupo">
+    <label for="whatsapp">Whatsapp para contato
+    </label>
+    <input type="tel" id="whatsapp" name="whatsapp" placeholder="(88) 99999-9999" required>
+    </div>
+      
+    <div class="frodape">
+    <button id="bt2" type="submit" class="btn">Realizar análise grátis</button>
+    <small class="fsmall">Sua resposta em até 1 dia útil.</small>
+    </div>
+    
+    </div>
+    </form>
+    </div>
+    </div>
+  </section>
+  
+  <footer class="foot">
+    <div class="conteudo">
+    <p>© 2026 SolVentus. Todos os direitos reservados.
+    </p>
+    <p>
+    Escritório ceará: Av. Santos Dumont Fortaleza, CE
+    </p>
+    </div>
+  </footer>
+<script src="script.js"></script>
+</body>
+</html>
